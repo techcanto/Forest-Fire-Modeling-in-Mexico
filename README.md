@@ -45,7 +45,7 @@ The core physical principles are:
 
 ---
 
-## 4. Installation, Execution & Latency
+## 4. Installation & Execution 
 
 **Requirements:** Python ≥ 3.10 (standard library only: `csv`, `math`, `random`, `time`) *or* a C compiler (`gcc`).
 
@@ -54,6 +54,25 @@ The core physical principles are:
 python incendio.py
 ```
 
-
+### C version:
+```bash
+gcc -O3 -o incendio incendio.c -lm
+./incendio
+```
+## 5. Results
+Graph 1: Cellular Automaton States (Fire Front vs Burn Scar)
 ![Result 1](mapas_estado.png)
+Graph 2: Environmental Impact (Biomass & CO₂ Emissions)
 ![Result 2](emisiones_co2.png)
+
+
+## 6. AI Disclosure
+Artificial Intelligence (specifically DeepSeek) was used in this project for:
+
+- Analyzing the original thesis PDF to extract the governing PDEs and relevant citations.
+
+- Deriving the discretized cellular automaton rules and the C/Python numerical implementation.
+
+- Drafting and structuring the documentation for this README.
+
+All physical constants, calibration values, and test results were verified against the original thesis and standard literature.
