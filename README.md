@@ -24,7 +24,7 @@ It serves as a fast forecasting tool to evaluate how wind, fuel density, and rad
 The model is adapted from the heat-conservation PDE derived in *Fernández Medina (2015)*. It abstracts the complex differential equations into a **Monte Carlo cellular automaton**, where only the radiative/diffusive term is resolved locally.
 
 The core physical principles are:
-1. **Stefan-Boltzmann Law:** A burning tree emits radiation proportional to \( E = \sigma T^4 \).
+1. **Stefan-Boltzmann Law:** A burning tree emits radiation proportional to $E = \sigma T^4$.
 2. **Beer-Lambert Attenuation:** Radiation decays geometrically and exponentially over distance \( d \): \( q(d) \propto \frac{r^2}{d^2} e^{-\alpha d} \).
 3. **Calorimetry:** A receiver tree heats up according to \( \Delta T = \frac{\Delta E}{m \cdot c} \). Ignition occurs at \( 560.93 \text{ K} \).
 4. **Environmental Impact:** Burned biomass (\( m_{burned} \)) and CO₂ emissions are calculated using standard IPCC factors (\( 47\% \) carbon fraction, \( \text{CO}_2/\text{C} = 3.667 \)).
