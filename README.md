@@ -25,9 +25,9 @@ The model is adapted from the heat-conservation PDE derived in *Fernández Medin
 
 The core physical principles are:
 1. **Stefan-Boltzmann Law:** A burning tree emits radiation proportional to $E = \sigma T^4$.
-2. **Beer-Lambert Attenuation:** Radiation decays geometrically and exponentially over distance \( d \): \( q(d) \propto \frac{r^2}{d^2} e^{-\alpha d} \).
-3. **Calorimetry:** A receiver tree heats up according to \( \Delta T = \frac{\Delta E}{m \cdot c} \). Ignition occurs at \( 560.93 \text{ K} \).
-4. **Environmental Impact:** Burned biomass (\( m_{burned} \)) and CO₂ emissions are calculated using standard IPCC factors (\( 47\% \) carbon fraction, \( \text{CO}_2/\text{C} = 3.667 \)).
+2. **Beer-Lambert Attenuation:** Radiation decays geometrically and exponentially over distance $d$: $q(d) \propto \frac{r^2}{d^2} e^{-\alpha d}$.
+3. **Calorimetry:** A receiver tree heats up according to $\Delta T = \frac{\Delta E}{m \cdot c}$. Ignition occurs at $560.93 \text{ K}$.
+4. **Environmental Impact:** Burned biomass ($m_{burned}$) and CO₂ emissions are calculated using standard IPCC factors ($47\%$ carbon fraction, $\text{CO}_2/\text{C} = 3.667$).
 
 **References:**
 - *Base Thesis:* Fernández Medina, L.P. (2015). "Modelo matemático-numérico para simular la propagación de incendios forestales". IPICYT.
