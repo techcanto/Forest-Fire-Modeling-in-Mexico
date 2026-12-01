@@ -52,3 +52,7 @@ The core physical principles are:
 ### Python version:
 ```bash
 python incendio.py
+
+
+![Result 1](mapas_estado.png)
+![Result 2](emisiones_co2.png)
